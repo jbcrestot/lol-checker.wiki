@@ -16,5 +16,6 @@ To install the application, you first need :
 3. For the server side, dependency management is handle by npm so you need to execute, Whereas for the client side, we use bower, npm install command should execute it for you.
 `npm install`
 
-4. the generate full css, we use sass with compass ; go to the f5 folder and just type
-`compass compile`
+~~4. the generate full css, we use sass with compass ; go to the f5 folder and just type
+`compass compile`~~
+Sass will soon be added
