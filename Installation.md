@@ -8,15 +8,13 @@ To install the application, you first need :
 
 # Procedure
 1. clone this repository
-    git clone git@github.com:jbcrestot/lol-checker.git
+`git clone git@github.com:jbcrestot/lol-checker.git`
 
 2. go to the root directory "lol-checker"
-    cd lol-checker
+`cd lol-checker`
 
-3. For the server side, dependency management is handle by npm so you need to execute
-    npm install
+3. For the server side, dependency management is handle by npm so you need to execute, Whereas for the client side, we use bower, npm install command should execute it for you.
+`npm install`
 
-Whereas for the client side, we use bower, npm install command should already have executed it.
-
-4. the generate full css, we use sass with compass 
-    Go to the f5 folder and just type : "compass compile"
+4. the generate full css, we use sass with compass ; go to the f5 folder and just type
+`compass compile`
