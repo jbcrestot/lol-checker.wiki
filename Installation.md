@@ -3,7 +3,8 @@ To install the application, you first need :
 - nodejs
 - npm
 - bower
-_(npm will try to execute your nodejs bin with the "node" command, so if you are on unix/linux system, check if you have an existing alias node --> nodejs)_
+
+_npm will try to execute your nodejs bin with the "node" command, so if you are on unix/linux system, check if you have an existing alias node --> nodejs_
 
 # Procedure
 1. clone this repository
