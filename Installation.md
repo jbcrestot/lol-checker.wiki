@@ -3,8 +3,7 @@ To install the application, you first need :
 - nodejs
 - npm
 - bower
-- composer
-(npm will try to execute your nodejs bin with the "node" command, so if you are on unix/linux system, check if you have an existing alias node --> nodejs)
+_(npm will try to execute your nodejs bin with the "node" command, so if you are on unix/linux system, check if you have an existing alias node --> nodejs)_
 
 # Procedure
 1. clone this repository
