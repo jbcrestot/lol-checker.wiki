@@ -19,3 +19,6 @@ To install the application, you first need :
 ~~4. the generate full css, we use sass with compass ; go to the f5 folder and just type
 `compass compile`~~
 Sass will soon be added
+
+# Configuration
+See more at the [configuration page](https://github.com/jbcrestot/lol-checker/wiki/Configuration)
